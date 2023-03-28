@@ -22,12 +22,11 @@
 * [[YouTubeBubble]]
 
 **Settings**
-* AppSettings
-* GlobalScalarSettings
-* JSONSettings
-* MusicSettings
-* Overlay
-* PhoneSettings
-* StyleSettings
-* TimeoutSettings
-* ViSettings
+* [[AppSettings]]
+* [[GlobalScalarSettings]]
+* [[JSONSettings]]
+* [[MusicSettings]]
+* [[PhoneSettings]]
+* [[StyleSettings]]
+* [[TimeoutSettings]]
+* [[ViSettings]]

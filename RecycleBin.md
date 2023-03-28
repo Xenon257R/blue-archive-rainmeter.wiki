@@ -1,3 +1,5 @@
+[[images/recyclebin.png]]
+
 This side app serves as a desktop sticky-note to store information that needs quick access.
 
 ## Components & Behaviors

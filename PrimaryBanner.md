@@ -1,3 +1,6 @@
+[[images/weatherbanner.png]]
+[[images/userbanner.png]]
+
 This skin displays various information according to its variant.
 
 # Variants

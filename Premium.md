@@ -1,3 +1,5 @@
+[[images/premium.png]]
+
 This skin displays information based on the selected variant.
 
 # Variants

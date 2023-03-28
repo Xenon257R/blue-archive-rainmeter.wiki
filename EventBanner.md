@@ -1,3 +1,5 @@
+[[images/steamevent.png]]
+
 This skin displays a marquee of the most recent update log of a catalog of *Steam* games.
 
 ## Components & Behaviors

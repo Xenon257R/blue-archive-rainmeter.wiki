@@ -1,3 +1,5 @@
+[[images/currency.png]]
+
 This skin displays the avaliable storage space of your system.
 
 ## Components & Behaviors

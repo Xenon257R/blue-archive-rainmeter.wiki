@@ -1,3 +1,5 @@
+[[images/phone.png]]
+
 This side app serves as a shortcut to your most-used social app of choice.
 
 ## Components & Behaviors

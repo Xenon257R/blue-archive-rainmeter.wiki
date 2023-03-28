@@ -1,3 +1,5 @@
+[[images/trayandapps.png]]
+
 This skin serves as a tray to place your apps on (aesthetically). Also displays Date & Time.
 
 ## Components & Behaviors

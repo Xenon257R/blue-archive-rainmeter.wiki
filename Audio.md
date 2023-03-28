@@ -1,4 +1,4 @@
-[[images\visualizer.png]]
+[[images/audiobutton.png]]
 
 This side app serves as a button to toggle [[AudioVisualizer]] on and off.
 

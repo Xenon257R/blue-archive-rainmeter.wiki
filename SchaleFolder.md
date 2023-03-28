@@ -1,3 +1,5 @@
+[[images/schalefolder.png]]
+
 This skin serves as a shortcut to File Explorer, with an additional feature in a variant.
 
 # Variants

@@ -1,3 +1,6 @@
+[[images/toggleoff.png]]
+[[images/toggleon.png]]
+
 This skin switches on/off skins.
 
 ## Components & Behaviors

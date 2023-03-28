@@ -1,3 +1,5 @@
+[[images/energy.png]]
+
 This skin displays the amount of "energy" you have. Comes with two variants.
 
 # Variants

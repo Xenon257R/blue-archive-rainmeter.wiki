@@ -1,3 +1,5 @@
+[[images/visualizer.png]]
+
 This skin displays the audio level of your system. It also displays the current album + track name when available.
 
 ## Components & Behaviors

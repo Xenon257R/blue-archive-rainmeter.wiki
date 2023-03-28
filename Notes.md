@@ -1,3 +1,5 @@
+[[images/notes.png]]
+
 This skin is a mini-hub for various small options.
 
 ## Components & Behaviors

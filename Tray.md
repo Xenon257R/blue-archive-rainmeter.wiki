@@ -8,5 +8,5 @@ This skin serves as a tray to place your apps on (aesthetically). Also displays 
 - Resizes itself horizontally according to the working screen's width
 
 ## Details
-### - Dynamic Tray Width
+### Dynamic Tray Width
 - The tray, regardless of your Global Scalar, will always be **93.75%** of your screen's width in length. If this automated size is undesireable, you can go into the `tray.ini` file and adjust the `TrayWidth` variable to another percentage of your screen or a fixed value.

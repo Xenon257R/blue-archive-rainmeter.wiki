@@ -21,10 +21,10 @@ This skin is a notes section where you can write down various information for qu
 | `sensitive` | `boolean` | `true`                    |                                                                                                          |
 
 ## Details
-### - :speech_balloon: Security is Only 2 Mouseclicks Worth
+### :speech_balloon: Security is Only 2 Mouseclicks Worth
 Absolutely under no circumstances should you think about putting sensitive information in `.txt` files, such as Bank Account Details or passwords. While there exists a `sensitive` option, the most it does is prevent accidents where you accidentally hover of the skin and reveal its contents immediately. There are better ways to go about safely and securely storing said information such as password managers, and this skin is best treated as a digital sticky-note.
 
-### - Breaking Down `file_id`
+### Breaking Down `file_id`
 `file_id` is a number that generates an associated `.txt` file of the same ID (after stripping `-` and `.` occurrences). As such, multiple entries sharing the same file ID will cause both of those entries to point to the same file, meaning when you change the contents of the file, it will effect both entries. This is particularly important when a sensitive entry shares the same ID as a non-sensitive one, so be careful!
 
 This system opted to use a numeric system because while it would have been easier to just use the `name` parameter to generate the `.txt` file, it cannot be ruled out the disaster certain characters such as `\` or `:` may bring, which `name` is perfectly fine accepting.

@@ -50,7 +50,7 @@ This skin serves as a shortcut to File Explorer, with an additional feature in a
 ## Details
 ### Proper Accreditation
 As per the terms of the *MangaDex* API's [Acceptable Use Policy](https://api.mangadex.org/docs/), this section is dedicated to fully credit *MangaDex* to make this skin work. This skin as provided **DOES NOT** provide direct functionality to read chapters and does not run paid ads and services, and only pulls Cover Images, some manga metadata and 0 or 1 chapter entries per manga.
-### - 15's the Limit - And You Should Most Definitely Refrain From Increasing This One
+### 15's the Limit - And You Should Most Definitely Refrain From Increasing This One
 This skin enforces an active database limit of 15 active entries at a time. This limit is to adhere to the *MangaDex* API's rate limits so that your IP does not get blacklisted for excessive calls. THEORETICALLY, you can uncap the limit all the way to 100 as this is the hard cutoff in their API, but this is most definitely overkill and brings very little benefit. This, on top of the written cache system should make it so that the skin only ever make at maximum `(1+2n)` calls every hour.
 ### New Chapter(s) Available!
 If any entry in the active database has found a chapter you haven't read since your last marked timestamp, this pop up will be visible. It will automatically hide itself after you have marked every entry as "caught up" once again.

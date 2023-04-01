@@ -24,9 +24,9 @@ This skin switches on/off skins.
 - **Left-Clicking the Tray**: Deactivates all the skins catalogued and enabled in the database.
 
 ## Details
-### - Automatic Timeout
+### Automatic Timeout
 The ToggleSwitch automatically deactivates your catalogued skins if you leave your machine idle for some time. This metric is measured by [x] number of seconds since the last mouse or keyboard input by the Windows OS. By default, the timeout value is 600 seconds (5 minutes) of inactivity. You may set this value to 0 or less as specified by the tooltip to completely disable this feature.
-### - `\toggleon.ini`
+### `\toggleon.ini`
 A second skin that comes activated but hidden in the default layout. It does not respond to ToggleSwitch being clicked directly, but hides/unhides itself appropriately according to whether the ToggleSwitch skin is active or not. As such, this skin should never be deactivated, only ever hidden. Otherwise, it will be impossible to re-load the suite unless you have a saved layout, which will also de-activate skins you may have wanted to keep running such as AudioVisualizer or MusicPlayer.
 
 Its attributes are the same as ToggleSwitch except for the following:

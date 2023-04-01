@@ -10,7 +10,7 @@ This side app serves as a desktop sticky-note to store information that needs qu
 - **Hovering Over the Clipboard**: Displays the current number of files & folders in the Recycle Bin as well as the total size.
 
 ## Details
-### - :speech_balloon: No Empty Bin Function Here
+### :speech_balloon: No Empty Bin Function Here
 **NOTICE:** This behavior will become default with the v1.1.0 update.
 
 I believe it is good practice to sit down and go through the contents of your Recycle Bin one by one before deciding to delete files for good instead of just deleting everything in bulk. Otherwise, what was the point of buffering files from getting permanently deleted for days on end?

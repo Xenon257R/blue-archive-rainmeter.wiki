@@ -43,7 +43,7 @@ Mouse Actions will only work in their skin's respective modes.
 - **Right-Clicking the Tray**: Expands the skin into *Expanded Mode*.
 
 ## Details
-### - Unfortunately Unsupported...
+### Unfortunately Unsupported...
 **NOTICE:** Support for `WebNowPlaying` will arrive with the 1.1.0 update.
 
 This skin's supported players follows the restrictions as specified in the [NowPlaying documentation](https://docs.rainmeter.net/manual/measures/nowplaying/) provided by *Rainmeter*. Following the list, the skin has been programmed to "ghost out" what is documented to be unsupported features for respective players (though the buttons themselves still respond to mouse clicks).

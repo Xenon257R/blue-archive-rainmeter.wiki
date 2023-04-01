@@ -21,12 +21,12 @@ Skins with context menu options will have this section, listing its contents. Ma
 Mouse interactions of a skin will be listed under this header in bulletin fashion.
 
 ## Details
-### - What This Section's For
+### What This Section's For
 Specific behaviors or quirks a skin will be expalained at the end of the page under the **Details** header as shown here. They will each have their own unique header names.
 
 :speech_balloon: Developer suggestions will be prepended with :speech_balloon:. These notes are usually opinionative and refer to design choices that readers may opt to challenge or ignore. It is also a way for me to suggest theoretical ideas that you may want to try out.
 
-### - CPU Usage
+### CPU Usage
 Certain skins consume more resources than others. Many will like to optimize their setup to eat as little resources as possible. The very first change you can make is enabling **Hardware Acceleration** in the *Rainmeter* client and restarting *Rainmeter*. If this still isn't enough, the list below shows the most resource-intensive skins from worst to not-so-bad, with unlisted skins being near-neglegible. Disabling and removing them from the ToggleSwitch database will remove them properly. However, in case you still want to use them, you can follow the steps in how to reduce their consumption in exchange for some of their quality.
 
 1. AudioVisualizer
@@ -47,7 +47,7 @@ Certain skins consume more resources than others. Many will like to optimize the
 
 As AudioVisualizer is the worst offender, it is disabled behind the Audio skin so that the user must manually switch it on/off.
 
-### - A Strictly Bookmark-Only Policy
+### A Strictly Bookmark-Only Policy
 This section disregards `Primarybanner\weatherbanner.ini` as it is a redesigned version of JSMorley's Weather skin, who has documented it better on their own [*Rainmeter* forum thread](https://forum.rainmeter.net/viewtopic.php?f=118&t=34628#p171501).
 
 There are up to a total of 3 skins that uses information gathered from the internet to display information. The skins are the following:

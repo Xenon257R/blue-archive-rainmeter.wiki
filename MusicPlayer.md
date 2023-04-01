@@ -16,7 +16,7 @@ This skin is a portable music player.
 ## Context Menu Options
 - Enable/Disable Animations
   - The appropriate option will appear according to the currently active option.
-- Change Player Type
+- [[Change Player Type|MusicSettings]]
 
 ## Mouse Actions
 Mouse Actions will only work in their skin's respective modes.

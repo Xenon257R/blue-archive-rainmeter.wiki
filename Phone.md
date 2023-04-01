@@ -6,7 +6,7 @@ This side app serves as a shortcut to your most-used social app of choice.
 - (1000 ms) Update Value: Requires 1-second cycle to correctly determine whether the social app is active or not.
 
 ## Context Menu Options
-- Change Social App
+- [[Change Social App|PhoneSettings]]
 
 ## Mouse Actions
 - **Left-Clicking the Phone**: Executes *Rainmeter* Bangs as specified by the user in `Execution`.

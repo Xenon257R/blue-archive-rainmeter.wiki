@@ -14,7 +14,7 @@ This skin displays the audio level of your system. It also displays the current 
 
 ## Context Menu Options
 - Visualizer Settings
-- Change Player Type
+- [[Change Player Type|MusicSettings]]
 
 ## Details
 ### - A Large Container of Lines

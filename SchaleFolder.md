@@ -23,7 +23,7 @@ This skin serves as a shortcut to File Explorer, with an additional feature in a
 - Downloads and caches data from the internet
 
 ## Context Menu Options
-- Edit Database
+- [[Edit Database|JSONSettings]]
 - Force Data Update
   - Forces the Skin to reassess data despite last check's timestamp.
 - Enable/Disable Animations

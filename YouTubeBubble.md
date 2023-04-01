@@ -9,7 +9,7 @@ This skin displays a marquee of the most recent update log of a catalog of *Stea
 - Downloads and caches data from the internet
 
 ## Context Menu Options
-- Edit Database
+- [[Edit Database|JSONSettings]]
 - ID Extractor
 - Force Data Update
   - Clears local cache data to force the Skin to reassess data.

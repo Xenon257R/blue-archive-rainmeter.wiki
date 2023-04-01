@@ -15,7 +15,7 @@ All skins can be predetermined to have certain components or behaviors unless co
 - Responds to ToggleSwitch
 
 ## Context Menu Options
-Skins with context menu options will have this section, listing its contents. Many will typically open up UI elements for configuration which have dedicated sections in this wiki under the [[Settings]] header. Otherwise, the Context Menu Option will be explained within the section.
+Skins with context menu options will have this section, listing its contents. Many will typically open up UI elements for configuration which have dedicated sections in this wiki under the **Settings** header. Otherwise, the Context Menu Option will be explained within the section.
 
 ## Mouse Actions
 Mouse interactions of a skin will be listed under this header in bulletin fashion.

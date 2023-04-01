@@ -3,8 +3,6 @@
 This skin serves as a tray to place your apps on (aesthetically). Also displays Date & Time.
 
 ## Components & Behaviors
-- luascripts:
-  - youtube.lua
 - (50%, 0%) Anchor Point
 - (1000 ms) Update Value: Requires 1-second cycle so the clock can tick
 - Resizes itself horizontally according to the working screen's width

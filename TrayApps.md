@@ -7,7 +7,7 @@ This template uses adaptive colors and utilizes a spritesheet structure. To thos
   - appbase.inc
 
 ## Context Menu Options
-- Rewire App
+- [[Rewire App|AppSettings]]
 - Enable/Disable Shine
   - The appropriate option will appear according to the currently active option.
   - This setting is changed for all Tray Apps that inherit `appbase.inc`.

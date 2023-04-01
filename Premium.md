@@ -19,7 +19,7 @@ This skin displays information based on the selected variant.
   - premiumstats.lua
 
 ## Context Menu Options
-- Edit Database
+- [[Edit Database|JSONSettings]]
 
 | Name        | Type      | Example                   | Notes                                                                                           |
 | ----------- | --------- | ------------------------- | ----------------------------------------------------------------------------------------------- |

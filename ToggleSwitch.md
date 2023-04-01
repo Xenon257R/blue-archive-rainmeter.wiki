@@ -11,8 +11,8 @@ This skin switches on/off skins.
 - (1000 ms) Update Value: Requires 1-second cycle to check if the user is idle.
 
 ## Context Menu Options
-- Edit Database
-- Change Timeout Value
+- [[Edit Database|JSONSettings]]
+- [[Change Timeout Value|TimeoutSettings]]
   - The value is expessed in seconds.
 
 | Name        | Type      | Example                     | Notes                                |

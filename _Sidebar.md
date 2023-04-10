@@ -20,15 +20,14 @@
 * [[Tray]]
 * [[TrayApps]]
 * [[MusicPlayer]]
-
-**[[List]]**
-* [[Loadscreen]]
-* [[HomeButton]]
-* [[AronaGrid]]
-* [[ShopList]]
-* [[DungeonList]]
-* [[RaidList]]
-* [[QuestList]]
+* [[List]]
+  * [[Loadscreen]]
+  * [[HomeButton]]
+  * [[AronaGrid]]
+  * [[ShopList]]
+  * [[DungeonList]]
+  * [[RaidList]]
+  * [[QuestList]]
 
 **Settings**
 * [[AppSettings]]

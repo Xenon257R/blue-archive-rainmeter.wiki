@@ -21,7 +21,7 @@ These two special classes are reserved classes and can only be instanced once ea
 - `version` makes the cell a GitHub tracker for this Rainmeter suite's updates. It has a minimum size requirement of 5x2, and its `execution` parameter will be overwritten to open the Suite's [Releases page](https://github.com/Xenon257R/blue-archive-rainmeter/releases).
 - `resources` makes the cell a system metrics display. It has a minimum size requirement of 4x4. From top to bottom, it displays:
   - CPU
-  - Memory
+  - RAM
   - GPU
   - C:\ used storage
   - D:\ used storage

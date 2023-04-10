@@ -1,4 +1,4 @@
-[[images\hubswitchfunction.png]]
+[[images/hubswitchfunction.png]]
 
 This UI skin helps adding auxiliary *Rainmeter* bangs for the appropriate transition code whenever used. Intended for changing wallpapers only.
 

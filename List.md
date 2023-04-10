@@ -17,14 +17,14 @@ To test it in action, the default installation programs all [[SchaleFolder]] var
 
 Currently, only [[TrayApps]] and [[SchaleFolder]] can use the codes to switch hubs. The codes are as shown below:
 
-| Code     | Function                                                     |
-| -------- | ------------------------------------------------------------ |
-| `#LSCR#` | Emulates a transition screen.                                |
-| `#GRID#` | Switches to the [[Arona System Grid layout|AronaGrid]].      |
-| `#SHOP#` | Switches to the [[Sora Shop layout|ShopList]].               |
-| `#DNGN#` | Switches to the [[Momoka Search Engine layout|DungeonList]]. |
-| `#RAID#` | Switches to the [[Rin Game Catalog layout|RaidList]].        |
-| `#QSTS#` | Switches to the [[Ayumu Quests layout|QuestList]].           |
+| Code     | Function                                                 |
+| -------- | -------------------------------------------------------- |
+| `#LSCR#` | Emulates a transition screen.                            |
+| `#GRID#` | Switches to the Arona System Grid layout|AronaGrid.      |
+| `#SHOP#` | Switches to the Sora Shop layout|ShopList.               |
+| `#DNGN#` | Switches to the Momoka Search Engine layout|DungeonList. |
+| `#RAID#` | Switches to the Rin Game Catalog layout|RaidList.        |
+| `#QSTS#` | Switches to the Ayumu Quests layout|QuestList.           |
 
 To use the code, simply write it into the appropriate field. In a **TrayApp**, this is the **Execution** parameter. For **SchaleFolder**, select the Context Menu option labeled **Edit Right-Click** and write in the code in the pop up that shows. So for example, if you wish a TrayApp to switch to the Arona Grid layout with the transition screen, the code you would write in is `#LSCR##GRID#`.
 

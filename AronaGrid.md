@@ -8,9 +8,9 @@ This skin is a 12x12 cell grid best used for System specs and shortcuts to vario
 | Name         | Type      | Example                   | Notes                                                                                                      |
 | ------------ | --------- | ------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | `dimensions` | `string`  | `0,0,4,2`                 | The dimensions must follow the exact syntax of `x,y,w,h`. `x` and `y` are 0-indexed.                       |
-| `image`      | `string ` | `image.jpg`               | The root directory of the images is located in `@Resources\assets\largebuttons`.                           |
-| `class`      | `string ` | `version`                 | Only two classes exist and used once each: `version` and `resources`. Basic entries do not need a class.   |
-| `execution`  | `string ` | `"C:\Windows"`            | The syntax is the same as one *Rainmeter* bang without the enclosing brackets.                             |
+| `image`      | `string`  | `image.jpg`               | The root directory of the images is located in `@Resources\assets\largebuttons`.                           |
+| `class`      | `string`  | `version`                 | Only two classes exist and used once each: `version` and `resources`. Basic entries do not need a class.   |
+| `execution`  | `string`  | `"C:\Windows"`            | The syntax is the same as one *Rainmeter* bang without the enclosing brackets.                             |
 
 ## Mouse Actions
 - **Left-clicking a Cell**: Executes its programmed function.
@@ -19,7 +19,7 @@ This skin is a 12x12 cell grid best used for System specs and shortcuts to vario
 ### `version` and `resources`
 These two special classes are reserved classes and can only be instanced once each, with the first to claim it being the winning cell.
 - `version` makes the cell a GitHub tracker for this Rainmeter suite's updates. It has a minimum size requirement of 5x2, and its `execution` parameter will be overwritten to open the Suite's [Releases page](https://github.com/Xenon257R/blue-archive-rainmeter/releases).
-- `resources` makes the cell a system metrics display. From top to bottom, it displays:
+- `resources` makes the cell a system metrics display. It has a minimum size requirement of 4x4. From top to bottom, it displays:
   - CPU
   - Memory
   - GPU

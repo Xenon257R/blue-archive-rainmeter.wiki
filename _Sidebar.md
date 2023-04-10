@@ -21,9 +21,19 @@
 * [[TrayApps]]
 * [[MusicPlayer]]
 
+**[[List]]**
+* [[Loadscreen]]
+* [[HomeButton]]
+* [[AronaGrid]]
+* [[ShopList]]
+* [[DungeonList]]
+* [[RaidList]]
+* [[QuestList]]
+
 **Settings**
 * [[AppSettings]]
 * [[GlobalScalarSettings]]
+* [[HubSettings]]
 * [[JSONSettings]]
 * [[MusicSettings]]
 * [[PhoneSettings]]

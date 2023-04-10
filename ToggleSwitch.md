@@ -15,10 +15,11 @@ This skin switches on/off skins.
 - [[Change Timeout Value|TimeoutSettings]]
   - The value is expessed in seconds.
 
-| Name        | Type      | Example                     | Notes                                |
-| ----------- | --------- | --------------------------- | ------------------------------------ |
-| `skin`      | `string`  | `BlueArchive\PrimaryBanner` | Forward slashes (`/`) will not work. |
-| `variant`   | `string`  | `weatherbanner`             | Do not append `.ini` or `.inc`.      |
+| Name        | Type      | Example                     | Notes                                                           |
+| ----------- | --------- | --------------------------- | --------------------------------------------------------------- |
+| `skin`      | `string`  | `BlueArchive\PrimaryBanner` | Forward slashes (`/`) will not work.                            |
+| `variant`   | `string`  | `weatherbanner`             | Do not append `.ini` or `.inc`.                                 |
+| `main_only` | `boolean` | `true`                      | Defines whether or not the skin is only active in the Main Hub. |
 
 ## Mouse Actions
 - **Left-Clicking the Tray**: Deactivates all the skins catalogued and enabled in the database.

@@ -1,4 +1,4 @@
-Welcome to the wiki for the *Blue Archive* *Rainmeter* suite! This wiki is currently up to date for the [**v1.0.0** release](https://github.com/Xenon257R/blue-archive-rainmeter/releases/tag/v1.0.0).
+Welcome to the wiki for the *Blue Archive* *Rainmeter* suite! This wiki is currently up to date for the [**v1.1.0** release](https://github.com/Xenon257R/blue-archive-rainmeter/releases/tag/v1.1.0).
 
 This is the central hub for all things related to the fan-made *Blue Archive* *Rainmeter* Suite.
 
@@ -31,23 +31,31 @@ Specific behaviors or quirks a skin will be expalained at the end of the page un
 ### CPU Usage
 Certain skins consume more resources than others. Many will like to optimize their setup to eat as little resources as possible. The very first change you can make is enabling **Hardware Acceleration** in the *Rainmeter* client and restarting *Rainmeter*. If this still isn't enough, the list below shows the most resource-intensive skins from worst to not-so-bad, with unlisted skins being near-neglegible. Disabling and removing them from the ToggleSwitch database will remove them properly. However, in case you still want to use them, you can follow the steps in how to reduce their consumption in exchange for some of their quality.
 
-1. AudioVisualizer
+1. Loadscreen
+   - Do not use it. It is an optional "transition" skin.
+2. AudioVisualizer
    - Increase the Update value of the skin, reducing framerate.
    - Reduce the `FFTSize` value in the `[MeasureAudio]` measure. Will reduce the quality of the audio measurements.
    - Remove the shadow layer of the visualizer entirely from the configuration file. The Meters to remove are `[AudioGridShadow]` and `[AudioShadow]`.
-2. MusicPlayer
+3. MusicPlayer
    - Disable Animations from the context menu.
-3. SchaleFolder\mangafolder.ini
+4. SchaleFolder\mangafolder.ini
    - Disable Animations from the context menu.
-4. EventBanner
+5. EventBanner
    - Disable Animations from the context menu. The marquee will also no longer automatically scroll.
-5. YouTubeBubble
+6. YouTubeBubble
    - Disable Animations from the context menu. The marquee will also no longer automatically scroll.
-6. TrayApps (increases for every TrayApp used)
+7. Lists\\\*
+   - `aronagrid.ini` is the most severe due to the system display (if you have it active), followed by the remaining variants due to mouse interaction animations.
+     - The one exception is `dungeonlist.ini`, which on top of having a `-1` Update cycle does not have any animated components outside of the startup tween.
+   - There currently exists no way to reduce its resource consumption and still use it easily. The best compromise is to have as little database entries as possible so the lists never need to be scrolled, which is where the most graphic-instensive components lie.
+8. TrayApps (increases for every TrayApp used)
    - Disable Shine from the context menu. This option is disabled by default. This option affects every TrayApp.
    - Adaptive and Simple TrayApps have Shine switches independent of the other group.
 
-As AudioVisualizer is the worst offender, it is disabled behind the Audio skin so that the user must manually switch it on/off.
+Loadscreen is strictly opt-in using the code `#LSCR#`. If trying to use it chugs your system, **DON'T USE IT**.
+
+As AudioVisualizer is also one of the worst offenders, it is disabled behind the Audio skin so that the user must manually switch it on/off.
 
 ### A Strictly Bookmark-Only Policy
 This section disregards `Primarybanner\weatherbanner.ini` as it is a redesigned version of JSMorley's Weather skin, who has documented it better on their own [*Rainmeter* forum thread](https://forum.rainmeter.net/viewtopic.php?f=118&t=34628#p171501).

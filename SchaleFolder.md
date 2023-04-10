@@ -9,14 +9,25 @@ This skin serves as a shortcut to File Explorer, with an additional feature in a
 # `\schalefolder.ini`
 
 ## Components & Behaviors
+- @includes:
+  - [[hubswitch.inc|List]]
 - (100%, 100%) Anchor Point
+
+## Context Menu Options
+- Edit Right-Click
+  - Opens a pop-up where you can enter a function for the Right Click Action.
+    - Intended for a Sub-Hub transition. Default layout comes with `#GRID#` as its parameter.
+- [[Edit HubSwitch Parameters|HubSettings]]
 
 ## Mouse Actions
 - **Left-clicking the Folder**: Opens up File Explorer.
+- **Right-clicking the Folder**: (v1.1.0) Runs the programmed execution from the Edit Right-Click context menu.
 
 # `\mangafolder.ini`
 
 ## Components & Behaviors
+- @includes:
+  - [[hubswitch.inc|List]]
 - luascripts:
   - manga.lua
 - (100%, 100%) Anchor Point
@@ -27,6 +38,10 @@ This skin serves as a shortcut to File Explorer, with an additional feature in a
 - Force Data Update
   - Forces the Skin to reassess data despite last check's timestamp.
 - Enable/Disable Animations
+- Edit Right-Click
+  - Opens a pop-up where you can enter a function for the Right Click Action.
+    - Intended for a Sub-Hub transition. Default layout comes with `#GRID#` as its parameter.
+- [[Edit HubSwitch Parameters|HubSettings]]
 
 | Name        | Type      | Example                                | Notes                                      |
 | ----------- | --------- | -------------------------------------- | ------------------------------------------ |
@@ -35,6 +50,7 @@ This skin serves as a shortcut to File Explorer, with an additional feature in a
 
 ## Mouse Actions
 - **Left-Clicking the Folder**: Opens up File Explorer.
+- **Right-clicking the Folder**: (v1.1.0) Runs the programmed execution from the Edit Right-Click context menu.
 - **Left-Clicking the [OPEN] Tab**: Pulls up the manga catalogue to browse. Replaces itself with [CLOSE].
   - This button is replaced by [EMPTY] if the manga database is empty.
 - **Left-Clicking the [CLOSE] Tab**: Puts back the manga catalogue. Replaces itself with [OPEN].

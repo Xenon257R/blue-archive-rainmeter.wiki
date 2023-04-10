@@ -5,6 +5,7 @@ This template uses adaptive colors and utilizes a spritesheet structure. To thos
 ## Components & Behaviors
 - @includes:
   - appbase.inc
+  - [[hubswitch.inc|List]]
 
 ## Context Menu Options
 - [[Rewire App|AppSettings]]

@@ -58,3 +58,6 @@ The folder icon serves as a shortcut to the `@Resources\Fonts` directory in whic
 
 ### Export/Import
 The buttons to the right of the Style Settings header are, from left to right, `Export` and `Import` buttons. Clicking `Export` will convert the currently selected style settings to a string and place it in your clipboard. Pressing `Import` will open up a dialog box in which you can paste in said strings for use.
+
+### SFX Mute
+This button allows you to mute all sound effects made by the Suite. The entire suite must be refreshed to apply the changes properly.

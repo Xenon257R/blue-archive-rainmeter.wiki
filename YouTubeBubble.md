@@ -11,6 +11,8 @@ This skin displays a marquee of the most recent update log of a catalog of *Stea
 ## Context Menu Options
 - [[Edit Database|JSONSettings]]
 - ID Extractor
+  - If this tool fails, there are various online tools to do the same task. You can also extract the ID yourself from a channel's Page Source.
+  - A valid ID will always start with `UC`.
 - Force Data Update
   - Clears local cache data to force the Skin to reassess data.
 - Force All Update

@@ -1,6 +1,6 @@
 [[images/youtube.png]]
 
-This skin displays a marquee of the most recent update log of a catalog of *Steam* games.
+This skin displays a marquee of the most recent upload of a catalog of *YouTube* channels.
 
 ## Components & Behaviors
 - luascripts:

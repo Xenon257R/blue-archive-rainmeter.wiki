@@ -5,6 +5,8 @@ This multi-element tray serves as a shortcut to various skins and/or application
 ## Context Menu Options
 - Change Global Scalar
   - You can rescale all skins written for this suite by changing this value. It can also be automated to scale to your active window's height.
+- Change Language
+  - You can change the `.inc` language file you wish to use for the whole suite. The file MUST be located in `@Resources\lang`.
 - Use Resource Monitor Option
   - Changes the first app icon and shortcut to Resource Monitor.
 - Use Win 10 Personalize Option 

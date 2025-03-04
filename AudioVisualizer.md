@@ -51,3 +51,5 @@ In the case the variables break and desync with the state of the ToggleSwitch, y
 In the default layout, AudioVisualizer is set to render in the same location as EventBanner. To prevent visual overlap, AudioVisualizer is given priority over EventBanner.
 
 AudioVisualizer is activated Hidden and will only unhide itself after EventBanner is fully hidden or disabled. EventBanner, being on an Update rate of 1000ms, may take up to a second to respond to AudioVisualizer's activation.
+
+If you do not desire this behavior, the `StandaloneVisualizer` variant is the same skin, only devoid of all the "intelligence" of hiding/unhiding itself in accordance to the rest of the suite. You can opt to use this variant if you are organizing the desktop to have all your desired skins active at the same time.

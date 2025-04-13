@@ -7,7 +7,7 @@ This UI saves and applies all changes as they are being made. No refresh is requ
 
 # Fields
 ### Global Scalar
-This field accepts a positive numeric value to scale the suite.
+This field accepts a positive numeric value between `[0.5 - 2.0]` inclusive to scale the suite.
 
 :speech_balloon: It is highly advised to not get too experimental with your values, as if you go to small or too large immediately, the skins can get scrunched up/bloated to the point of no return, or worse, straight up crash. If you reached this point, you can manually open the file `@Resources\user\config.inc` and revert the `#GScale#` value manually. `1` is recommended for a soft reset.
 

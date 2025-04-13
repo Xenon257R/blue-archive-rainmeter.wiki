@@ -1,4 +1,4 @@
-Welcome to the wiki for the *Blue Archive* *Rainmeter* suite! This wiki is currently up to date for the [**v1.2.1** release](https://github.com/Xenon257R/blue-archive-rainmeter/releases/tag/v1.2.1).
+Welcome to the wiki for the *Blue Archive* *Rainmeter* suite! This wiki is currently up to date for the [**v1.2.2** release](https://github.com/Xenon257R/blue-archive-rainmeter/releases/tag/v1.2.2).
 
 This is the central hub for all things related to the fan-made *Blue Archive* *Rainmeter* Suite.
 

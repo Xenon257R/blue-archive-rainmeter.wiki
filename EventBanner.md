@@ -13,14 +13,18 @@ This skin displays a marquee of the most recent update log of a catalog of *Stea
 - Force Update
   - Clears local cache files to force the Skin to redownload resources.
 - Enable/Disable Animations
+- Enable/Disable Quicklaunch
+  - Changes the Double Left-Click behavior of the skin.
 
 | Name        | Type      | Example   | Notes                                    |
 | ----------- | --------- | --------- | ---------------------------------------- |
 | `id`        | `number`  | `440`     | A valid ID is always a positive integer. |
 
 ## Mouse Actions
-- **Double Left-Clicking the Banner**: Opens the News page in the *Steam* client.
+- **Double Left-Clicking the Banner**: Opens the News page in the *Steam* client. With Quicklaunch enabled, it will instead launch the game.
+- **Double Left-Clicking the Update Title**: Opens the News page in the *Steam* client. Only present when Quicklaunch is enabled.
 - **Right-Clicking the Banner**: Iterates to the next entry in the database.
+- **Hovering over the Banner**: Disables animations temporarily. Is ineffective if the user has 1 or less entries, or if animations are disabled.
 
 ## Details
 ### EVENT!

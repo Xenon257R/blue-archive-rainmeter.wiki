@@ -31,6 +31,7 @@ This skin displays a marquee of the most recent upload of a catalog of *YouTube*
 - **Right-Clicking the Bubble**: Iterates to the next entry in the database.
 - **Left-Clicking the Scrollbar**: Iterates to the selected entry in the database.
   - The scrollbar will not be displayed if 1 or less entries are active.
+- **Hovering over the Channel**: Disables animations temporarily. Is ineffective if the user has 1 or less entries, or if animations are disabled.
 
 ## Details
 ### The YouTube Channel Icon

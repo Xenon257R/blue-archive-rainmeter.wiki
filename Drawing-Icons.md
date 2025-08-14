@@ -28,7 +28,7 @@ If you want to draw adaptive icons, this step-by-step guide should help you do s
 
 Once everything is drawn to your liking, split the layers horizontally side-by-side *with no gaps inbetween each of them*. The left will be the topmost layer and the right the bottommost, i.e. the shadow. It will help a lot to have a temporary square backdrop at the very bottom of the icon so you can perfectly arrange them flush to each other with no gap in between using vertex snapping in your software of choice. If you did it correctly, the final result should be a `1400x200px` image, or any other `7:1` ratio depending on your square canvas dimensions as shown above. **REMEMBER TO LEAVE GAPS FOR THE LAYERS YOU DID NOT UTILIZE.**
 
-### "Bleaching" Everything
+### Step 3: "Bleaching" Everything
 [[images/tutorial/spritesheet.png]]
 
 Once split appropriately, make everything white. The skin expects a colorless sprite to paint over with the suite's color themes.

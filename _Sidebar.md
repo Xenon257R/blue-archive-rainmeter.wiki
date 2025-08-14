@@ -39,3 +39,6 @@
 * [[StyleSettings]]
 * [[TimeoutSettings]]
 * [[ViSettings]]
+
+**Drawing Adaptive Icons**
+* [[Drawing Icons]]

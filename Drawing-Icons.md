@@ -4,7 +4,7 @@ If you want to draw adaptive icons, this step-by-step guide should help you do s
 ### Step 1: Drawing the Image
 [[images/tutorial/icon.png]]
 
-**NOTE:** If you don't want to bother with Adaptive Icons, you only need to do  **Step 1**. At the end of this step, export the result as a .`jpg` and you're already done! Just make sure you are using an `AppSimple` template and not the `App0` template.
+**NOTE:** If you don't want to bother with Adaptive Icons, you only need to do  **Step 1**. At the end of this step, export the result as a `.jpg` and you're already done! Just make sure you are using an `AppSimple` template and not the `App0` template.
 
 1. Get a reference of the icon you wish to draw and plan out how you will deconstruct it into (up to) 4 layers.
 2. Create a square canvas. All of the icons present in the suite uses a `200x200px` canvas, but if you are using a vector-based software, any square canvas will work - you can scale it up and down in post as desired.

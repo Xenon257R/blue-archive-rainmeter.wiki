@@ -60,8 +60,11 @@ This skin serves as a shortcut to File Explorer, with an additional feature in a
 - **Left-Clicking the Square to the top-left of the Manga**: Timestamps the associated manga with the current time, marking it as "caught up".
   - A "caught up" entry will display a stamp.
   - Further clicks on an already "caught up" entry will NOT update the timestamp to the current value.
-- **Left-Clicking the Manga Entry**: Opens up the next chapter released since the specified timestamp the value above.
-  - If "caught up", instead opens the manga's MangaDex home page.
+  - (v1.2.4) **Right-Clicking** will undo the stamp **only if the entry has been stamped in the same cycle**. Once the skin has been refreshed in any manner, stamps can no longer be undone.
+    - If you wish to clear stamps, you may delete the `DownloadFile` directory located in `BlueArchive\SchaleFolder` and refresh the skin, which will "factory reset" all timestamps of all entries.
+- **Double Left-Clicking the Manga Entry**: Opens up the next chapter released since the specified timestamp the value above.
+  - If "caught up", instead opens the manga's *MangaDex* home page.
+- **Double Left-Clicking the 5-Character String to the Top-Right of the Manga**: (v1.2.4) Opens up the *MangaDex* home page of the manga entry.
 
 ## Details
 ### Proper Accreditation
